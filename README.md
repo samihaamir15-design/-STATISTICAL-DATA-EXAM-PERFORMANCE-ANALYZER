@@ -1,4 +1,5 @@
-# -STATISTICAL-DATA-EXAM-PERFORMANCE-ANALYZER# Statistical Data & Exam Performance Analyzer (C++)
+# -STATISTICAL-DATA-EXAM-PERFORMANCE-ANALYZER
+## Statistical Data & Exam Performance Analyzer (C++)
 
 ## Project Overview
 A C++ program designed to analyze student exam performance and calculate class statistics.
